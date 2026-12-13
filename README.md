@@ -38,6 +38,18 @@ request barely moved.
 The memory change did not save money. It bought more context for the
 same money.
 
+## What this is not
+
+This is one component of a larger system, not the whole thing.
+
+It solves memory cost and context stability. It does not decide whether an
+action is allowed. The trust layer that classifies proposed actions, refuses
+dangerous ones, and writes a hash-chained receipt for every decision lives
+in a separate, currently private codebase. A measured paper on that
+component, including its own 55.3 percent false positive rate, is in
+progress and will be published here.
+
+If you came looking for the guard, that is the honest status.
 ## What is in this repo
 
 - RULES.md, the five cache rules
