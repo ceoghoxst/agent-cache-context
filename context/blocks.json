@@ -1,0 +1,5 @@
+[
+  {"name": "rules", "path": "context/rules.txt", "pinned": true, "required": true},
+  {"name": "profile", "path": "context/profile.txt", "pinned": false, "required": false},
+  {"name": "session", "path": "context/session.txt", "pinned": false, "required": false}
+]
