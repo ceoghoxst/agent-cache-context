@@ -1,4 +1,4 @@
-﻿# The Cache Rules
+# The Cache Rules
 
 Measured on one machine running an AI agent all day.
 Not a benchmark. A billing dashboard.
